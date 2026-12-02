@@ -6,5 +6,7 @@
     "python.languageServer": "Default",
     "[javascript]": {
         "editor.defaultFormatter": "vscode.typescript-language-features"
-    }
+    },
+    "python.defaultInterpreterPath": "/bin/python",
+    "php.debug.executablePath": "otp/lamp/bin/php"
 }

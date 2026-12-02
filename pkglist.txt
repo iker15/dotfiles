@@ -212,6 +212,7 @@ pwvucontrol
 python
 python-defusedxml
 python-packaging
+python-pandas
 rclone
 realtime-privileges
 rebuild-detector
@@ -270,6 +271,7 @@ wine-mono
 wireplumber
 wl-clipboard
 wpa_supplicant
+xdebug
 xdelta3
 xdg-desktop-portal-gtk
 xdg-desktop-portal-hyprland

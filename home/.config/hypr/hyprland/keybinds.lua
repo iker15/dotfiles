@@ -223,3 +223,6 @@ create_bind(
         " -a 'Shell' -A 'Test1=I got it!' -A 'Test2=Another action'"
     )
 )
+
+-- Dracula (extension VS Code): boton lateral trasero del raton = pausar/seguir
+hl.bind("mouse:275", hl.dsp.exec_cmd("touch $XDG_RUNTIME_DIR/dracula-pausa"), { non_consuming = true })
