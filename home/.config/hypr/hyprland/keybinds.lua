@@ -225,4 +225,12 @@ create_bind(
 )
 
 -- Dracula (extension VS Code): boton lateral trasero del raton = pausar/seguir
-hl.bind("mouse:275", hl.dsp.exec_cmd("touch $XDG_RUNTIME_DIR/dracula-pausa"), { non_consuming = true })
+-- en vs code solo pausa/sigue, en el resto de ventanas hace "atras" normal
+hl.bind("mouse:275", function()
+    local w = hl.get_active_window()
+    if w and w.class == "code-oss" then
+        hl.dispatch(hl.dsp.exec_cmd("touch $XDG_RUNTIME_DIR/dracula-pausa"))
+    elseif w then
+        hl.dispatch(hl.dsp.pass({ window = w }))
+    end
+end)
